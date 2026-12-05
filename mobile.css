@@ -1,0 +1,20 @@
+@media (max-width: 600px) {
+  .header { min-height: 70px; padding: .75rem 6%; }
+  .menu { min-width: 64px; min-height: 44px; font: inherit; cursor: pointer; }
+  .header nav { max-height: calc(100dvh - 70px); overflow-y: auto; gap: 0; }
+  .header nav a { display: block; width: 100%; padding: .7rem 0; font-size: 1rem; }
+  .hero { min-height: 0; padding: 3.5rem 6% 2.5rem; gap: 2rem; overflow: visible; }
+  .hero-copy, .section > div, .program > div { min-width: 0; }
+  h1 { font-size: clamp(2.35rem, 10vw, 3.75rem); line-height: 1; letter-spacing: -.045em; margin: 1.5rem 0; overflow-wrap: anywhere; }
+  h2 { font-size: clamp(2.5rem, 9vw, 3.5rem); overflow-wrap: anywhere; }
+  .program h3 { font-size: clamp(2.6rem, 9vw, 3.5rem); overflow-wrap: anywhere; }
+  .hero-art { width: min(100%, 300px); padding: 1.25rem; transform: none; }
+  .hero-bottom { position: static; grid-column: 1; margin-top: .5rem; }
+  .actions { gap: 1rem; align-items: stretch; flex-direction: column; }
+  .actions a { min-height: 44px; display: flex; align-items: center; }
+  .section, .program { padding: 4rem 6%; }
+  .page-photo img { height: 65vw; min-height: 220px; }
+  .page-photo figcaption { max-width: 85%; }
+  .social { gap: 1rem; flex-direction: column; }
+  .social a, footer a, .home-links a { overflow-wrap: anywhere; }
+}
